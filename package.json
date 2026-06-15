@@ -1,0 +1,24 @@
+{
+  "name": "kirby-proxy",
+  "version": "1.0.0",
+  "description": "Simple Node Reverse Proxy",
+  "license": "MIT",
+  "author": "Mahdi Manzouri",
+  "keywords": [
+    "proxy",
+    "reverse proxy",
+    "node proxy",
+    "node reverse proxy",
+    "kirby proxy",
+    "kirby-proxy"
+  ],
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server",
+    "dev": "nodemon server"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
