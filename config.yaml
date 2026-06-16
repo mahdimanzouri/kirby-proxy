@@ -2,7 +2,9 @@ proxy:
   host: "localhost"
   port: 5000
   # backend: "localhost:3000"
-  backend: ["localhost:3000", "localhost:3001"] # for round robin load balancing
+  backend:
+    - "localhost:3000"
+    - "localhost:3001"
 log:
   error: "./logs/error.log"
   access: "./logs/access.log"
